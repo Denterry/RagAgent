@@ -1,0 +1,34 @@
+# RAG Agent Dependencies
+
+# Web framework
+fastapi==0.115.5
+uvicorn[standard]==0.32.1
+pydantic==2.10.3
+pydantic-settings==2.7.0
+jinja2==3.1.5
+
+# Environment and config
+python-dotenv==1.0.1
+
+# ── Cloud LLM & Embeddings (default) ──────────────────────────────────────
+anthropic>=0.40.0          # Claude LLM (MODEL_PROVIDER=anthropic)
+openai>=1.50.0             # OpenAI embeddings (EMBED_PROVIDER=openai)
+voyageai>=0.3.0            # Voyage AI embeddings (EMBED_PROVIDER=voyage)
+
+# ── HTTP (used by Ollama / LM Studio local providers) ─────────────────────
+requests==2.32.3
+
+# ── Data processing ────────────────────────────────────────────────────────
+numpy==2.2.1
+pandas==2.2.3
+openpyxl==3.1.5
+
+# ── PDF processing ─────────────────────────────────────────────────────────
+PyMuPDF==1.24.14
+
+# ── CLI ─────────────────────────────────────────────────────────────────────
+typer==0.15.1
+
+# ── Testing ─────────────────────────────────────────────────────────────────
+pytest==8.3.4
+pytest-asyncio==0.24.0

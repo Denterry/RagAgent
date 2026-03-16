@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+
+# Environment — keep .env.example, never commit .env
+.env
+!.env.example
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+
+# Pytest
+.pytest_cache/
+.coverage
+
+# Generated outputs and cache (not needed in repo)
+data/generated/outputs/
+data/generated/cache/
+
+# ── INDEX FILES ARE INTENTIONALLY NOT IGNORED ──────────────────
+# Commit data/generated/indexes/ so the deployment works
+# without an embedding API call at startup.
+# data/generated/indexes/  ← NOT in gitignore on purpose

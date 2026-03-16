@@ -1,0 +1,15 @@
+{
+  "pdf_path": "/Users/todorov_want/Desktop/HSE/ManagingInnovativeBusiness/RAG/rag_agent/data/raw/Национальная_стратегия_развития_ИИ_2024.pdf",
+  "pdf_hash": "c7a3faed6c499ffd3d030a4b2cb62d5b4dfd33c17143394fd6c5e1c012874a4e",
+  "embed_model": "voyage-3-lite",
+  "chunk_count": 81,
+  "chunk_size": 1000,
+  "chunk_overlap": 150,
+  "fingerprint": "9c9ab8575ba84baf",
+  "created_at": {
+    "path": "/Users/todorov_want/Desktop/HSE/ManagingInnovativeBusiness/RAG/rag_agent/data/raw/Национальная_стратегия_развития_ИИ_2024.pdf",
+    "size": 226349,
+    "hash": "c7a3faed6c499ffd3d030a4b2cb62d5b4dfd33c17143394fd6c5e1c012874a4e",
+    "name": "Национальная_стратегия_развития_ИИ_2024.pdf"
+  }
+}
